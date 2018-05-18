@@ -17,7 +17,7 @@ Will setting the threshold lower depict more function and really idiosyncratic w
  
 `This is how zeta works (Schöch, 2018, my transl.).`
 
-`For each feature i, its occurrence is obtained within the segments of the target partition Z and of the comparison partition V. This is the document frequency (df). `
+`For each feature i, its occurrence is obtained on the level of segments within of the target partition Z and within the comparison partition V. ("In how many of the segments does the i appear?"). This is the document frequency (df). `
 
 `Next, these values are transformed into proportions by dividing them by the number of segments of the partition, n(Z) resp. n(V).`
 
